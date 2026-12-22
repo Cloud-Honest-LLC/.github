@@ -13,6 +13,8 @@ Custom software, mobile and web apps and cloud services. Private by design, fair
 <p align="center">
   <a href="https://cloudhonest.com">cloudhonest.com</a> ·
   <a href="https://apps.apple.com/us/developer/cloud-honest-llc/id1882750146">All our apps on the App Store</a> ·
+  <a href="https://www.linkedin.com/company/cloudhonest">LinkedIn</a> ·
+  <a href="https://www.facebook.com/cloudhonest.official">Facebook</a> ·
   <a href="mailto:support@cloudhonest.com">support@cloudhonest.com</a>
 </p>
 

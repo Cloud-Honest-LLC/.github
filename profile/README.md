@@ -13,6 +13,7 @@ Custom software, mobile and web apps and cloud services. Private by design, fair
 <p align="center">
   <a href="https://cloudhonest.com">cloudhonest.com</a> ·
   <a href="https://apps.apple.com/us/developer/cloud-honest-llc/id1882750146">All our apps on the App Store</a> ·
+  <a href="https://play.google.com/store/apps/developer?id=CLOUD+HONEST+LLC">Google Play</a> ·
   <a href="https://www.linkedin.com/company/cloudhonest">LinkedIn</a> ·
   <a href="https://www.facebook.com/cloudhonest.official">Facebook</a> ·
   <a href="mailto:support@cloudhonest.com">support@cloudhonest.com</a>
@@ -40,7 +41,7 @@ Apps we design, build and run ourselves.
 | <img src="assets/apps/ohmlify.png" width="48" alt=""> | **Ohmlify**<br>iPhone, iPad | Wire color codes (IEC, NEC and more) and a voltage drop calculator for electricians. Works offline. | [Website](https://app.cloudhonest.com/ohmlify/) · [App Store](https://apps.apple.com/us/app/wire-color-codes-ohmlify/id6763763058) |
 | <img src="assets/apps/pomodoro-cat.png" width="48" alt=""> | **Pomodoro Cat**<br>iPhone, iPad | A cute cat study timer and planner: subjects, exam countdowns and ambient sounds. No ads. | [Website](https://app.cloudhonest.com/pomodoro-cat/) · [App Store](https://apps.apple.com/us/app/pomodoro-cat-study-timer/id6830648989) |
 | <img src="assets/apps/amtwise.png" width="48" alt=""> | **Amtwise**<br>Web | German bureaucracy explained, city by city: Anmeldung, residence permit, Kindergeld and more, in English and German. | [Website](https://amtwise.de) |
-| <img src="assets/apps/paceprompt.png" width="48" alt=""> | **PacePrompt**<br>iPhone, iPad · Android *coming soon* | A teleprompter that listens as you speak and scrolls the script at your pace, on the phone itself. Record with the script next to the lens or float it over other apps. | [Website](https://app.cloudhonest.com/paceprompt/) · [App Store](https://apps.apple.com/us/app/paceprompt-voice-teleprompter/id6848541836) |
+| <img src="assets/apps/paceprompt.png" width="48" alt=""> | **PacePrompt**<br>iPhone, iPad, Android | A teleprompter that listens as you speak and scrolls the script at your pace, on the phone itself. Record with the script next to the lens or float it over other apps. | [Website](https://app.cloudhonest.com/paceprompt/) · [App Store](https://apps.apple.com/us/app/paceprompt-voice-teleprompter/id6848541836) · [Google Play](https://play.google.com/store/apps/details?id=com.cloudhonest.paceprompt) |
 | <img src="assets/apps/platecount.png" width="48" alt=""> | **PlateCount**<br>iPhone · *coming soon* | Log meals with a photo or your voice and get honest calorie ranges. Your food diary stays on your iPhone. | [Website](https://app.cloudhonest.com/platecount/) |
 
 ## What we build with
